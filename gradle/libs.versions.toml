@@ -41,12 +41,12 @@ coil = "3.7.0"                 # Coil 3 (Compose Multiplatform) for lazy exercis
 purchases = "3.8.0"
 
 kotzilla = "3.0.1"
-spotless = "8.10.2"
+spotless = "8.12.0"
 
 # Firebase — Crashlytics only. google-services 4.4.1+ is the floor for the Crashlytics v3 plugin.
 googleServices = "4.6.0"
 firebaseCrashlyticsPlugin = "3.0.8"
-firebaseBom = "35.1.0"
+firebaseBom = "35.3.0"
 
 [libraries]
 firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
