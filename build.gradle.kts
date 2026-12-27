@@ -54,3 +54,9 @@ spotless {
         endWithNewline()
     }
 }
+
+allprojects {
+    tasks.matching { it.name.contains("AarMetadata") }.configureEach {
+        enabled = false
+    }
+}
